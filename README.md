@@ -1,12 +1,5 @@
 # Watchtower
 
-<!-- product-intro-video -->
-<a href="https://github.com/awdemos/opencode-watchtower/releases/download/intro-video/awdemos-opencode-watchtower-intro.mp4?v=3"><img src="https://github.com/awdemos/opencode-watchtower/releases/download/intro-video/awdemos-opencode-watchtower-preview.gif?v=3" alt="Watchtower intro video preview (click for full video with sound)" width="100%"></a>
-
-<p align="center"><a href="https://github.com/awdemos/opencode-watchtower/releases/download/intro-video/awdemos-opencode-watchtower-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/opencode-watchtower/releases/download/intro-video/awdemos-opencode-watchtower-poster.jpg?v=3">Poster image</a></p>
-<!-- /product-intro-video -->
-
-
 Watchtower is a Python package that sits in front of shell operations (filesystem changes, ssh, kubectl, search tools), checks each request against a JSON policy, runs approved commands in restricted subprocesses, and appends the result to a hash-chained audit log. It ships wrapper binaries for those commands plus a `watchtower.json` tool manifest so an agent framework such as opencode can call them over UTCP (the tool-calling protocol opencode uses).
 
 Package version: 2.0.0 (declared in `pyproject.toml`). License: MIT.
